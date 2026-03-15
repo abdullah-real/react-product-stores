@@ -1,0 +1,60 @@
+body{
+font-family:Arial;
+background:#f4f6f9;
+margin:0;
+}
+
+.controls{
+display:flex;
+gap:20px;
+padding:20px;
+justify-content:center;
+}
+
+.controls input{
+padding:10px;
+width:250px;
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:20px;
+padding:40px;
+}
+
+.card{
+background:white;
+padding:20px;
+border-radius:10px;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+text-align:center;
+}
+
+.card img{
+height:120px;
+}
+
+.card button{
+margin-top:10px;
+padding:10px;
+border:none;
+background:#007bff;
+color:white;
+border-radius:5px;
+cursor:pointer;
+}
+
+.details{
+display:flex;
+gap:40px;
+padding:40px;
+}
+
+.details img{
+height:300px;
+}
+
+.cart{
+padding:40px;
+}
